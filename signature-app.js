@@ -2,10 +2,10 @@ const express = require('express');
 const axios = require('axios');
 const app = express();
 
-// Configuration
-const ZENDESK_DOMAIN = 'https://elotouchcare.zendesk.com';
-const API_TOKEN = 'AItwPQ8Jdd5pVqaX9ZQYzoxRlf8SCr0ha3FK9AhX';
-const ZENDESK_EMAIL = 'roger.rhodes@elotouch.com';
+// Configuration - USE ENVIRONMENT VARIABLES
+const ZENDESK_DOMAIN = process.env.ZENDESK_DOMAIN || 'https://elotouchcare.zendesk.com';
+const API_TOKEN = process.env.ZENDESK_API_TOKEN;
+const ZENDESK_EMAIL = process.env.ZENDESK_EMAIL;
 
 // Middleware
 app.use(express.json());
